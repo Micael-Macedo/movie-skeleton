@@ -1,0 +1,72 @@
+[
+    {
+        "id": "1",
+        "title": "The Shawshank Redemption",
+        "poster": "/assets/images/shawshank.jpg",
+        "cast": ["Tim Robbins", "Morgan Freeman", "Bob Gunton"],
+        "year": "1994"
+    },
+    {
+        "id": "2",
+        "title": "The Godfather",
+        "poster": "/assets/images/godfather.jpg",
+        "cast": ["Marlon Brando", "Al Pacino", "James Caan"],
+        "year": "1972"
+    },
+    {
+        "id": "3",
+        "title": "The Dark Knight",
+        "poster": "/assets/images/batman.jpg",
+        "cast": ["Christian Bale", "Heath Ledger", "Aaron Eckhart"],
+        "year": "2008"
+    },
+    {
+        "id": "4",
+        "title": "Pulp Fiction",
+        "poster": "/assets/images/pulpfiction.jpg",
+        "cast": ["John Travolta", "Uma Thurman", "Samuel L. Jackson"],
+        "year": "1994"
+    },
+    {
+        "id": "5",
+        "title": "Forrest Gump",
+        "poster": "/assets/images/forrestgump.jpg",
+        "cast": ["Tom Hanks", "Robin Wright", "Gary Sinise"],
+        "year": "1994"
+    },
+    {
+        "id": "6",
+        "title": "Inception",
+        "poster": "/assets/images/inception.jpg",
+        "cast": ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Ellen Page"],
+        "year": "2010"
+    },
+    {
+        "id": "7",
+        "title": "The Matrix",
+        "poster": "/assets/images/matrix.jpg",
+        "cast": ["Keanu Reeves", "Laurence Fishburne", "Carrie-Anne Moss"],
+        "year": "1999"
+    },
+    {
+        "id": "8",
+        "title": "Parasite",
+        "poster": "/assets/images/parasite.jpg",
+        "cast": ["Song Kang-ho", "Lee Sun-kyun", "Cho Yeo-jeong"],
+        "year": "2019"
+    },
+    {
+        "id": "9",
+        "title": "Interstellar",
+        "poster": "/assets/images/interstellar.jpg",
+        "cast": ["Matthew McConaughey", "Anne Hathaway", "Jessica Chastain"],
+        "year": "2014"
+    },
+    {
+        "id": "10",
+        "title": "The Lord of the Rings: The Fellowship of the Ring",
+        "poster": "/assets/images/lotr.jpg",
+        "cast": ["Elijah Wood", "Ian McKellen", "Viggo Mortensen"],
+        "year": "2001"
+    }
+]
